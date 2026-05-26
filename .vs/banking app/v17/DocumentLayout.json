@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\C#\\banking app\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8165CB8F-CD0D-4206-A2ED-9BC5F66B6F35}|banking App\\banking App.csproj|z:\\c#\\banking app\\banking app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8165CB8F-CD0D-4206-A2ED-9BC5F66B6F35}|banking App\\banking App.csproj|solutionrelative:banking app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\C#\\banking app\\banking App\\Program.cs",
+              "RelativeDocumentMoniker": "banking App\\Program.cs",
+              "ToolTip": "Z:\\C#\\banking app\\banking App\\Program.cs",
+              "RelativeToolTip": "banking App\\Program.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAqwDEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:45:24.83Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

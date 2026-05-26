@@ -1,0 +1,28 @@
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\bin\Debug\net8.0\banking App.exe
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\bin\Debug\net8.0\banking App.deps.json
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\bin\Debug\net8.0\banking App.runtimeconfig.json
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\bin\Debug\net8.0\banking App.dll
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\bin\Debug\net8.0\banking App.pdb
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\obj\Debug\net8.0\banking App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\obj\Debug\net8.0\banking App.AssemblyInfoInputs.cache
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\obj\Debug\net8.0\banking App.AssemblyInfo.cs
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\obj\Debug\net8.0\banking App.csproj.CoreCompileInputs.cache
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\obj\Debug\net8.0\banking App.dll
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\obj\Debug\net8.0\refint\banking App.dll
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\obj\Debug\net8.0\banking App.pdb
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\obj\Debug\net8.0\banking App.genruntimeconfig.cache
+C:\Users\kobiga\Desktop\C\banking app\banking App\banking App\obj\Debug\net8.0\ref\banking App.dll
+Z:\C#\banking app\banking App\obj\Debug\net8.0\banking App.GeneratedMSBuildEditorConfig.editorconfig
+Z:\C#\banking app\banking App\obj\Debug\net8.0\banking App.AssemblyInfoInputs.cache
+Z:\C#\banking app\banking App\obj\Debug\net8.0\banking App.AssemblyInfo.cs
+Z:\C#\banking app\banking App\obj\Debug\net8.0\banking App.csproj.CoreCompileInputs.cache
+Z:\C#\banking app\banking App\obj\Debug\net8.0\banking App.dll
+Z:\C#\banking app\banking App\obj\Debug\net8.0\refint\banking App.dll
+Z:\C#\banking app\banking App\obj\Debug\net8.0\banking App.pdb
+Z:\C#\banking app\banking App\bin\Debug\net8.0\banking App.exe
+Z:\C#\banking app\banking App\bin\Debug\net8.0\banking App.deps.json
+Z:\C#\banking app\banking App\bin\Debug\net8.0\banking App.runtimeconfig.json
+Z:\C#\banking app\banking App\bin\Debug\net8.0\banking App.dll
+Z:\C#\banking app\banking App\bin\Debug\net8.0\banking App.pdb
+Z:\C#\banking app\banking App\obj\Debug\net8.0\banking App.genruntimeconfig.cache
+Z:\C#\banking app\banking App\obj\Debug\net8.0\ref\banking App.dll

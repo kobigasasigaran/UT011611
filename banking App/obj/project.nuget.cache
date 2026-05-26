@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "hsgndbf5CNM=",
+  "success": true,
+  "projectFilePath": "Z:\\C#\\banking app\\banking App\\banking App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\UT011611\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.21\\microsoft.dotnet.ilcompiler.8.0.21.nupkg.sha512",
+    "C:\\Users\\UT011611\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.21\\microsoft.net.illink.tasks.8.0.21.nupkg.sha512",
+    "C:\\Users\\UT011611\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.21\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.21.nupkg.sha512"
+  ],
+  "logs": []
+}
